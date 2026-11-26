@@ -2,6 +2,10 @@
 
 Экран ресепшена на React, TypeScript и Redux Toolkit. Данные клиентов и тарифов берутся из моков; сервер не требуется.
 
+## Деплой
+
+[https://reception-task.vercel.app/](https://reception-task.vercel.app/)
+
 ## Запуск
 
 Требуется Node.js 22.12+.
