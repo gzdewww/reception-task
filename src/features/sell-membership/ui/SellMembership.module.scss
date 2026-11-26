@@ -1,0 +1,45 @@
+.purchase {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.label {
+  font-weight: var(--font-weight-semibold);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.select {
+  flex: 1;
+  min-width: 0;
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-6);
+
+  dt {
+    font-size: var(--font-size-small);
+    color: var(--text-color-dark-ghost);
+  }
+
+  dd {
+    font-weight: var(--font-weight-semibold);
+  }
+}
+
+@media (max-width: 30rem) {
+  .controls {
+    flex-direction: column;
+
+    > button {
+      width: 100%;
+    }
+  }
+}

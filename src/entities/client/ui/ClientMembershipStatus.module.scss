@@ -1,0 +1,30 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-small);
+  font-weight: var(--font-weight-semibold);
+}
+
+.active {
+  background-color: var(--status-active-background);
+  color: var(--status-active-text);
+}
+
+.expired {
+  background-color: var(--status-expired-background);
+  color: var(--status-expired-text);
+}
+
+.empty {
+  background-color: var(--status-empty-background);
+  color: var(--text-color-dark);
+}
+
+.absent {
+  background-color: var(--surface-color-muted);
+  color: var(--text-color-dark);
+}

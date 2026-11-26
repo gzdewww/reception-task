@@ -1,0 +1,24 @@
+.select {
+  min-height: var(--control-size);
+  max-width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background-color: var(--surface-color);
+  color: var(--text-color-dark);
+  cursor: pointer;
+}
+
+.select:hover:not(:disabled),
+.select:focus-visible {
+  border-color: var(--focus-color);
+}
+
+.select[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.select option {
+  background-color: var(--surface-color);
+  color: var(--text-color-dark);
+}

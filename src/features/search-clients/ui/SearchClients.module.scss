@@ -1,0 +1,20 @@
+.search {
+  position: relative;
+}
+
+.input {
+  display: block;
+  width: 100%;
+  padding-inline-start: var(--control-size);
+}
+
+.icon {
+  position: absolute;
+  inset-inline-start: var(--space-3);
+  top: 50%;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  color: var(--text-color-dark-ghost);
+  transform: translateY(-50%);
+  pointer-events: none;
+}

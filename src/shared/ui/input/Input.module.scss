@@ -1,0 +1,27 @@
+.input {
+  min-height: var(--control-size);
+  max-width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background-color: var(--surface-color);
+  color: var(--text-color-dark);
+}
+
+.input:hover:not(:disabled),
+.input:focus-visible {
+  border-color: var(--focus-color);
+}
+
+.input::placeholder {
+  color: var(--text-color-dark-ghost);
+  opacity: 1;
+}
+
+.input:read-only:not(:disabled) {
+  background-color: var(--surface-color-readonly);
+}
+
+.input[aria-invalid="true"] {
+  border-color: var(--danger);
+}
